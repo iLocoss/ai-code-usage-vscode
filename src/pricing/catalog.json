@@ -16,7 +16,9 @@
     {
       "provider": "codex",
       "model": "gpt-6.3-astra",
-      "modelAliases": [],
+      "modelAliases": [
+        "GPT-6.3 Astra"
+      ],
       "currency": "USD",
       "priceUnit": "per_1m_tokens",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing",
@@ -40,7 +42,9 @@
     {
       "provider": "codex",
       "model": "gpt-6.2-astra",
-      "modelAliases": [],
+      "modelAliases": [
+        "GPT-6.2 Astra"
+      ],
       "currency": "USD",
       "priceUnit": "per_1m_tokens",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing",
@@ -64,7 +68,9 @@
     {
       "provider": "codex",
       "model": "gpt-6.2-sol",
-      "modelAliases": [],
+      "modelAliases": [
+        "GPT-6.2 Sol"
+      ],
       "currency": "USD",
       "priceUnit": "per_1m_tokens",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing",
@@ -88,7 +94,9 @@
     {
       "provider": "codex",
       "model": "gpt-6.1-sol",
-      "modelAliases": [],
+      "modelAliases": [
+        "GPT-6.1 Sol"
+      ],
       "currency": "USD",
       "priceUnit": "per_1m_tokens",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing",
@@ -112,7 +120,9 @@
     {
       "provider": "codex",
       "model": "gpt-6.1-terra",
-      "modelAliases": [],
+      "modelAliases": [
+        "GPT-6.1 Terra"
+      ],
       "currency": "USD",
       "priceUnit": "per_1m_tokens",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing",
@@ -162,7 +172,9 @@
     {
       "provider": "codex",
       "model": "gpt-6-sol",
-      "modelAliases": [],
+      "modelAliases": [
+        "GPT-6 Sol"
+      ],
       "currency": "USD",
       "priceUnit": "per_1m_tokens",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing",
@@ -186,7 +198,9 @@
     {
       "provider": "codex",
       "model": "gpt-6-luna",
-      "modelAliases": [],
+      "modelAliases": [
+        "GPT-6 Luna"
+      ],
       "currency": "USD",
       "priceUnit": "per_1m_tokens",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing",
